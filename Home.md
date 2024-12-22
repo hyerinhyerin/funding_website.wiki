@@ -1,1 +1,1 @@
-Welcome to the funding_website wiki!
+Welcome to the graduation_project_2022-2 wiki!
